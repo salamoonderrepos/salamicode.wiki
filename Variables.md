@@ -1,6 +1,7 @@
 Variables are ways to store data and access them later in the code.
 
-To declare a variable use the ``set`` keyword, followed by the variable name, then the ``to`` keyword, ending with the value of the variable.
+## Declaration
+Declaration of variables always follows this rule:  
+`set <ID> to <VALUE>`
 
-A declaration should look something like this:
-``set VariableName to "Variable"``
+Variables are dynamically typed so you don’t have to worry about matching values to data type keywords. Type a number and the parser will know you probably wanted an integer type variable.
