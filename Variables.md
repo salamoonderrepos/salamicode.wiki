@@ -15,3 +15,10 @@ set appleNumber to 32
 set fruitID to 'apple' + appleNumber
 ```  
 `appleNumber` is promoted to a string type to prevent an error with mismatching types. `appleNumber`, the variable itself, remains unchanged and continues to be an integer.
+
+## Constantiation
+Sometimes you need to declare a variable that doesn't change. Like a constant. You can define constants like this:  
+`set NAME to 'John Doe' finally`  
+Use the `finally` keyword to tell SalamiCode that you want `NAME` to be a final, or a constant, variable.  
+
+The identifier doesn't have to be all capitals, but it helps readabilty.
