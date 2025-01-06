@@ -29,13 +29,13 @@ Notice how strings are wrapped using `'`.
 ``set carModel to '2009 Honda Civic'``  
 
 Strings can be concatenated using the ``+`` operant.  
-You can pop part of a string using the ``-`` operant.
+You can pop a substring out of a string using the ``-`` operant.
 
 ``set fullName to 'John' + 'Johnson'``  
 ``set firstName to 'John Johnson' - 'Johnson'``
 
-Popping a string only pops the first instance in the string. If no instance is found then the string will remain unchanged.
-You can also use the `-*` operator to pop all instances in a string.
+Popping a string only pops the first instance of the substring in the string. If no instance is found then the original string will return unchanged.
+You can also use the `-*` operator to pop all instances of a substring in a string.
 
 ```
 set greeting to 'Welcome! Welcome from my mom too!' - 'Welcome'
