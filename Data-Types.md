@@ -49,6 +49,64 @@ print (sentence)
 ```  
 **Result:** ``' quick brown fox jumps over  lazy dog.'``
 
+## Groupings
+Groupings are your typical parenthesis which evaluate expressions.  
+`(3+2)`  
+`(4*(23/2))`  
+`etc...`  
+
+Special cases:
+- Groupings can be used with the `of` keyword. More about that is below.
+
 ## Booleans  
 
-Booleans are simply represented by `true` and `false`. 
+Booleans are simply represented by `true` and `false`.
+
+### Comparatives
+Comparatives are logical operations wrapped in square brackets. They follow a left-to-right order of operation.  
+
+`set isOrange to [apple==orange]`  
+All comparatives are first evaluated to a `true` or `false` value. If either isn't immediately determined, an error will be thrown.
+
+`set isBanana to [ [fruitIndex > 5] & fruit == banana]`  
+From left to right, first `fruitIndex` gets compared to five, then `fruit` gets compared to `banana`, before both being anded together.  
+
+Notes:
+- Comparatives **cannot** be used to resolve expressions.
+- Comparatives **must** have either a `true` or `false` result.
+- Comparatives can be used with normal parenthesis groupings, but parenthesis groupings can't be used with comparatives.
+
+**YES:**  
+`set x to [ y >= (x-2) ]`
+
+**NO:**  
+`set x to ( y * [x>44] )`
+
+## Arrays
+Arrays can be defined using curly brackets (`{}`).
+
+`set fruits to {'banana', 'apple', 'orange', 'kiwi'}`
+
+You can index an array using the `of` keyword.  
+`set apple to 2 of fruits`  
+Important Note: Indexes start at 1, not 0.  
+
+You can also use special functions to get data about arrays.
+`length of fruits` -> `4`  
+
+A simple program for looping over every fruit could look like this:  
+```
+set fruits to {'banana', 'apple', 'orange', 'kiwi'}
+set index to 1
+label loopStart
+print (index of fruits)
+-- in reality you could do whatever you wanted with the fruit. Printing is more fun though :)
+index++
+comp [(length of fruits)>index] jump loopStart
+```
+1. First `fruits` is declared to be an array with 4 elements.
+2. Declare `index` to be 1, because 1 is the first index of an array.
+3. We set a label called `loopStart`, which we can jump back too if we want
+4. Output the index of the fruits. (Ex. `2 of fruits` would output `apple`.)
+5. Increment `index` by 1.
+6. Compare the length of the `fruits` array to the `index` variable. If it is still within the range, then we go back to the loop start and do it again.
