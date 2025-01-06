@@ -24,9 +24,9 @@ set b to 1.2+5
 ```
 
 ## Strings
-``set name to 'John Johnson'``
-
-``set carModel to '2009 Honda Civic'``
+``set name to 'John Johnson'``  
+Notice how strings are wrapped using `'`.  
+``set carModel to '2009 Honda Civic'``  
 
 Strings can be concatenated using the ``+`` operant.  
 You can pop part of a string using the ``-`` operant.
@@ -38,16 +38,16 @@ Popping a string only pops the first instance in the string. If no instance is f
 You can also use the `-*` operator to pop all instances in a string.
 
 ```
-set greeting to “Welcome! Welcome from my mom too!” - “Welcome”
+set greeting to 'Welcome! Welcome from my mom too!' - 'Welcome'
 print (greeting)
 ```  
-**Result:** ``”! Welcome from my mom too!”``
+**Result:** ``'! Welcome from my mom too!'``
 
 ```
-set sentence to “the quick brown fox jumps over the lazy dog.” -* “the”
+set sentence to 'the quick brown fox jumps over the lazy dog.' -* 'the'
 print (sentence)
 ```  
-**Result:** ``” quick brown fox jumps over  lazy dog.”``
+**Result:** ``' quick brown fox jumps over  lazy dog.'``
 
 ## Booleans  
 
