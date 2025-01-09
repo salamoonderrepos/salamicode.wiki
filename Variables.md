@@ -1,7 +1,7 @@
 Variables are ways to store data and access them later in the code.
 
 ## Declaring
-Declaration syntax is as follows:
+Declaration syntax is as follows:  
 `set <variableName> to <variableValue>`
 
 Variables are dynamically typed so you don’t have to worry about matching values to data type keywords. Type a number and the parser will know you probably wanted an integer type variable.
