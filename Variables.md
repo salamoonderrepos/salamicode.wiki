@@ -1,6 +1,6 @@
 Variables are ways to store data and access them later in the code.
 
-## Declaration
+## Declaring
 Declaration of variables always follows this rule:  
 `set <ID> to <VALUE>`
 
@@ -22,3 +22,16 @@ Sometimes you need to declare a variable that doesn't change. Like a constant. Y
 Use the `finally` keyword to tell SalamiCode that you want `NAME` to be a final, or a constant, variable.  
 
 The identifier doesn't have to be all capitals, but it helps readabilty.
+
+## Declaring specifically for the global scope
+Sometimes you need to declare variables that need to be defined in the global scope. Use the keyword `globally` for this. For example:
+```
+sub initializeVariables
+set speed to 30 globally
+set size to {1920 1080} finally globally
+return void
+```  
+This subroutine declares two variables, `speed` and `size`.  
+
+`speed` is a number that, because it's being defined in the global scope, can be referenced from outside the subroutine.  
+`size` is an array that cannot be edited or reassigned, which also can be referenced from outside the subroutines local scope.
