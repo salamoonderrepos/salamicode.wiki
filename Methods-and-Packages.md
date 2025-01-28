@@ -1,7 +1,10 @@
 Methods are callable objects which can't be user defined within the code itself. Typically methods are found in packages which you can import using the `port` keyword followed by the package name.   
 
 # Packages   
-Packages are environments which can be imported using the `port` keyword. Package creation is not currently supported but is planned in the future. This is what package creation might look like:  
+Packages are environments which can be imported using the `port` keyword. Package creation is not currently supported but is planned in the future.  
+
+## Creating
+This is what package creation might look like:  
 ```xml
 <package identifier="myPackage">
 
@@ -28,6 +31,47 @@ A couple notes:
 before making a package.
 
 ***DO NOT USE PACKAGES FROM PEOPLE YOU DON'T TRUST! THERE'S RAW JAVA CODE WHICH CAN BE USED FOR MALICIOUS INTENT!***
+
+## Importing & Using
+As stated previously, importing a package into a SalamiCode file can be done using the `port` keyword.  
+
+Take this sample package.
+```xml
+<package identifier="Math">
+
+<var identifier="phi">1.618</var>
+
+<method identifier="Cube">
+    <java>
+        (NumberValue) x = (NumberValue) params.get(0)
+        (NumberValue) y = (NumberValue) params.get(1)
+        (NumberValue) z = (NumberValue) params.get(2)
+        return new NumberValue(x.value*y.value*z.value)
+    </java>
+    <params>
+        NumberValue
+        NumberValue
+        NumberValue
+    </params>
+</method>
+</package>
+```  
+
+We can import this package like so:  
+```
+port Math
+print Cube(3 10 2) from Math
+-- Out: 90
+print phi from Math
+-- Out: 1.618
+```   
+We use the from keyword to call methods from a package, unless imported directly from a package.
+```
+port Cube from Math
+print Cube(3 10 2)
+-- Out: 90
+```
+
 
 # Methods   
 Methods can be called using this syntax:   
