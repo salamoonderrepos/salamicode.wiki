@@ -2,6 +2,18 @@ Statements are hard-coded keywords that serve a specific purpose. Statements can
 
 # Statements
 
+## Set (`set`)
+Sets or declares a variable to a value. Variables can be defined globally or statically using their respective Keywords `globally` and `statically` put after the variable's value.
+```
+set MESSAGE to 'Hello, world!' finally
+set accuracy to 10
+
+print accuracy
+-- Out: 10
+```
+### To (`to`)
+Separates the variable name and the variable value.
+
 ## Jump (`jump`)
 The jump statement is the most important part of SalamiCode. It moves the program counter to a label defined somewhere else in the program. So it essentially *jumps* (hence the name "jump") to that location in the code. This is essential to make loops.
 
@@ -29,8 +41,40 @@ label end
 See comparatives in the Data Types page.
 
 ## Print (`print`)
-## Port
+Prints data to the console.
+```
+print "Hello, world!"
+```
+## Import (`port`)
+Imports packages into the runtime.
+```
+port Math
+```
+
+## Instance (`inst`)
+Creates a new instance of a given value or class.
+```
+class fruit(name color)
+    sub debug()
+        print 'Name: ' + name +', Color: '+color
+        return void
+    subend
+classend
+
+set apple to inst fruit('apple' 'red')
+```
 
 # Keywords
 ## Of (`of`)
+Used to index arrays.
+```
+set arr to {'apple' 'banana' 'orange}
+print 1 of arr
+-- Out: apple
+```
 ## From (`from`)
+Used to index packages.
+```
+port Math
+print Cube(10 13 14) from Math
+```
