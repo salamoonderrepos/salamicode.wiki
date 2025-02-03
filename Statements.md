@@ -1,5 +1,14 @@
 Statements are hard-coded keywords that serve a specific purpose. Statements cannot be user-coded with packages.
 
+# Full list of keywords
+| Keyword |      Use       |
+| ------- | -------------- |
+| `set`   | Variable declaration indicator |
+| `set`   | Variable declaration indicator |
+| `set`   | Variable declaration indicator |
+| `set`   | Variable declaration indicator |
+
+
 # Statements
 
 ## Set (`set`)
