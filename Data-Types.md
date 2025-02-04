@@ -1,6 +1,7 @@
 SalamiCode is a dynamically typed language with a limited set of data types.
 
 ## Integers
+Integers are numerical literals.
 ``set x to 3``  
 ``set foo to 2831``
 
@@ -8,6 +9,7 @@ Integers can be added to other integers with typical order of operations.
 ``set b to 31+28*3``
 
 ## Floating Point Numbers
+Floating point numbers are numerical literals with extra data for decimal storage.
 ``set x to 19.5``
 
 ``set foo to 293.139238194``
@@ -24,6 +26,7 @@ set b to 1.2+5
 ```
 
 ## Strings
+Strings are text literals which hold, well, text.
 ``set name to 'John Johnson'``  
 Notice how strings are wrapped using `'`.  
 ``set carModel to '2009 Honda Civic'``  
@@ -50,26 +53,22 @@ print (sentence)
 **Result:** ``' quick brown fox jumps over  lazy dog.'``
 
 ## Groupings
-Groupings are your typical parenthesis which evaluate expressions.  
+Groupings are your typical parenthesis which are used to evaluate expressions.  
 `(3+2)`  
 `(4*(23/2))`  
 `etc...`  
 
-Special cases:
-- Groupings can be used with the `of` keyword. More about that is below.
-
 ## Booleans  
-
-Booleans are simply represented by `true` and `false`.
+Booleans are binary values represented with `true` or `false`.
 
 ### Comparatives
-Comparatives are logical operations wrapped in square brackets. They follow a left-to-right order of operation.  
+Comparatives are logical evaluations wrapped in square brackets. They follow a left-to-right order of operation.  
 
 `set isOrange to [apple==orange]`  
 All comparatives are first evaluated to a `true` or `false` value. If either isn't immediately determined, an error will be thrown.
 
 `set isBanana to [ [fruitIndex > 5] & fruit == banana]`  
-From left to right, first `fruitIndex` gets compared to five, then `fruit` gets compared to `banana`, before both being anded together.  
+From left to right, first `fruitIndex` gets compared to five, then `fruit` gets compared to `banana`, before both of those are compared using the `&` operator.  
 
 Notes:
 - Comparatives **cannot** be used to resolve expressions.
@@ -85,7 +84,7 @@ Notes:
 ## Arrays
 Arrays can be defined using curly brackets (`{}`).
 
-`set fruits to {'banana', 'apple', 'orange', 'kiwi'}`
+`set fruits to {'banana' 'apple' 'orange' 'kiwi'}`
 
 You can index an array using the `of` keyword.  
 `set apple to 2 of fruits`  
@@ -96,7 +95,7 @@ You can also use special functions to get data about arrays.
 
 A simple program for looping over every fruit could look like this:  
 ```
-set fruits to {'banana', 'apple', 'orange', 'kiwi'}
+set fruits to {'banana' 'apple' 'orange' 'kiwi'}
 set index to 1
 label loopStart
 print (index of fruits)
