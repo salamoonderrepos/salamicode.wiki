@@ -1,7 +1,7 @@
 SalamiCode is a dynamically typed language with a limited set of data types.
 
 ## Integers
-Integers are numerical literals.
+Integers are numerical literals.  
 ``set x to 3``  
 ``set foo to 2831``
 
@@ -9,12 +9,12 @@ Integers can be added to other integers with typical order of operations.
 ``set b to 31+28*3``
 
 ## Floating Point Numbers
-Floating point numbers are numerical literals with extra data for decimal storage.
+Floating point numbers are numerical literals with extra data for decimal storage.  
 ``set x to 19.5``
 
 ``set foo to 293.139238194``
 
-Floating point numbers can be added to other floating point numbers.
+Floating point numbers can be added to other floating point numbers.  
 ``set b to 32.3+183.34``
 
 Type promotion is available for adding floating point numbers to regular integers.
@@ -26,7 +26,7 @@ set b to 1.2+5
 ```
 
 ## Strings
-Strings are text literals which hold, well, text.
+Strings are text literals which hold, well, text.  
 ``set name to 'John Johnson'``  
 Notice how strings are wrapped using `'`.  
 ``set carModel to '2009 Honda Civic'``  
