@@ -93,38 +93,11 @@ Calling the `pow` method will reference the method and NOT the subroutine.
 ## Available Methods
 
 Global Methods. (These methods can be used anywhere in your code).
-```
-set x to 4
-set y to 3
-
--- pow(num exponent) | Puts the left number to the power of the right.
--- Ex. 4^3
-set result to pow(4 3)
-print result
--- Out: 64
-
--- toString(x) | Converts any value to a string value.
-set foo to toString(102)
--- foo: StringValue("102")
-
--- toNumber(x) | Converts floats to string values.
-set floatingnumber to 10.0
-set a to toNumber(floatingnumber)
-print a
--- Out: 10
-print floatingnumber
--- Out: 10.0
-
--- Note: toNumber will throw an error if the floating point cannot collapse into a number. Ex:
--- set b to toNumber(28.3)
--- Out: ValueException
-
-
--- toFloat(x) | Converts numbers to floating values.
-set normalnumber to toFloat(83)
-print normalnumber
--- Out: 83.0
-
--- rand(min max)
-print rand(18 32)
--- Out: {Random number between 18 and 32}
+| Method Name | Use |
+| ------ | ----- |
+|`pow(Float: x, Float: y)` | `x` to the power of `y`. |
+| `toString(Value: x)` | Converts into StringValue data type. |
+| `toFloat(Float, Number: x)` | Converts into FloatValue data type. |
+| `toNum(Float, Number: x)` | Converts into NumberValue data type. |
+| `get(String: label)` | Gets text input from the user. |
+| `rand(Number: min, Number: max)` | Random number in-between `min` and `max`.
