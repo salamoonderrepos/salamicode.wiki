@@ -1,5 +1,5 @@
 ### Pages - 
-[[Home]] - *Main Page*  
+> [[Home]] - *Main Page*  
 [[Variables]] - *Variables and how they work*  
 [[Subroutines]] - *Subroutines and how they work*  
 [[Classes]] - *Classes and how they work*  
