@@ -5,7 +5,7 @@ SalamiCode is a silly coding language I made for fun. I started working on this 
 SalamiCode is of course really slow, 1500% slower than Python in fact, but hopefully I can get this down at least a little bit. Currently the lexer for sure needs to be redone. I also would like to redo the token system to accurately display line errors.
 
 ## **Features:**
-* Easy to sight-read and learn
+* Easy to learn
 * Dynamically Typed
 * Jump and Label statements
 * Subroutines
@@ -25,6 +25,6 @@ SalamiCode is of course really slow, 1500% slower than Python in fact, but hopef
 ## **Things that may or may not be happening (I'm indecisive)**
 
 * `loop` statement. Jumps to a label and decrements the provided number until it's 0.
-* `kill` statement which ends the program prematurely.
-* Ability to use "." or "from" when accessing object attributes.
+* ~~`kill` statement which ends the program prematurely.~~ REPLACED WITH `THROW` STATEMENT
+* ~~Ability to use "." or "from" when accessing object attributes.~~ REPLACED WITH `OF` STATEMENT
 * Ability to override methods with subroutines.
