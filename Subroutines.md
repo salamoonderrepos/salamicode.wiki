@@ -25,7 +25,7 @@ Notes:
 
 ## Special Parameters  
 Sometimes you need to pass in a parameter that in some cases might not even be passed in at all. These are called optional parameters can be defined by simply putting a `?` before a parameter name, like `?parameterTwo`. Consider the following example:
-```
+```lua
 -- Example
 sub multiplyNumbers num1 num2 ?num3
 -- A question mark before a paremeter means, if it isn't passed in, it will automatically be void.
