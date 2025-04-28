@@ -31,12 +31,13 @@
 | `==` | Equal to |
 | `&&` | And |
 | `\|\|` | Or |
+| `!` | Not |
 | Numerical Operations | ------ |
 | `+` | Addition |
-| `-` | Subtraction |
+| `-` | Subtraction (Negative) |
 | `*` | Multiplication |
 | `/` | Division |
-| `-*` | Complete string subtraction |
+| `-*` | Complete Subtraction |
 | Lexical Operations | ------ |
 | `()` | Expression Groupings |
 | `[]` | Conditional Groupings |
@@ -52,6 +53,8 @@
 | VoidValue | Empty value |
 | MethodValue | Value containing data about a method |
 | SubroutineValue | Value containing data about a subroutine |
+| ReturnValue | A wrapper used to mark data as being returned. |
+| AttributeValue | A subtype of a MethodValue which has a pre-defined immutable function when referenced. (Ex. `length` when referring to arrays)
 | ProgramCounter | Background value used for counting the program steps |
 | Environment | Stores scope information |
 | Value | Placeholder parent class |
