@@ -8,6 +8,7 @@
 | `subend` | Subroutine end indicator |
 | `classend` | Class end indicator |
 | `return` | Return statement |
+| `throw ` | Exception throw statement |
 | `port`   | Package import |
 | `inst`   | Class instantiator |
 | `to`   | Variable readability indicator |
