@@ -9,3 +9,4 @@ Global Methods -
 | `toNum` | `(Float, Number: x)` | Converts into NumberValue data type. |
 | `get` | `(String: label)` | Gets text input from the user. |
 | `rand` | `(Number: min, Number: max)` | Random number in-between `min` and `max`. |
+| `parse` | `(String: code)` | Code to evaluate. |
