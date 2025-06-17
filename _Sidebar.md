@@ -3,7 +3,7 @@
 [[Variables]] - *Variables and how they work*  
 [[Subroutines]] - *Subroutines and how they work*  
 [[Classes]] - *Classes and how they work*  
-[[Methods and Packages]] - *What are methods and how package creating and importing works.*
+[[Packages]] - *Package creation and how it works*
 
 For a list of all the Keywords:  
 [[Statements]]  
