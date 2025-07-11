@@ -7,6 +7,7 @@ General syntax goes as follows:
 sub <subroutineName> ( [parameters...] )
 {code to be ran}
 return <valueToBeReturned>
+subend
 ```  
 
 Notes:  
